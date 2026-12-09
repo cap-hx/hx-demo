@@ -9,7 +9,6 @@ const disciplines = [
   'Design operations',
   'Strategy'
 ]
-const site = Astro.site
 ---
 <section aria-labelledby="hero-title" class="relative overflow-hidden">
   <div class="mx-auto max-w-7xl px-6 lg:px-10 pt-14 pb-16 lg:pt-24 lg:pb-24 grid lg:grid-cols-12 gap-12 items-center">
@@ -30,32 +29,42 @@ const site = Astro.site
       </div>
     </div>
     <div class="lg:col-span-5">
-      <svg viewBox="0 0 480 480" class="w-full max-w-md mx-auto lg:max-w-none rounded-3xl" role="img" aria-label="Abstract composition of geometric shapes in navy, orange, and blue">
-        <rect width="480" height="480" fill="#E8E2D6" />
-        <!-- row 1 -->
-        <rect x="0" y="0" width="160" height="160" fill="#2340C8" />
-        <circle cx="80" cy="80" r="48" fill="#F5F2EC" />
-        <path d="M160 160 V0 A160 160 0 0 1 320 160 Z" fill="#FF6B35" />
-        <rect x="320" y="0" width="160" height="160" fill="#0E1424" />
-        <rect x="352" y="40" width="96" height="14" rx="7" fill="#F5F2EC" />
-        <rect x="352" y="73" width="72" height="14" rx="7" fill="#F5F2EC" />
-        <rect x="352" y="106" width="88" height="14" rx="7" fill="#FF6B35" />
-        <!-- row 2 -->
-        <rect x="0" y="160" width="160" height="160" fill="#FF6B35" />
-        <circle cx="80" cy="240" r="56" fill="#0E1424" />
-        <circle cx="240" cy="240" r="48" fill="none" stroke="#2340C8" stroke-width="20" />
-        <path d="M320 160 H480 A160 160 0 0 1 320 320 Z" fill="#2340C8" />
-        <!-- row 3 -->
-        <rect x="0" y="320" width="160" height="160" fill="#0E1424" />
-        <rect x="40" y="360" width="80" height="80" rx="14" fill="#FF6B35" />
-        <g fill="#0E1424">
-          <circle cx="200" cy="360" r="6" /><circle cx="240" cy="360" r="6" /><circle cx="280" cy="360" r="6" />
-          <circle cx="200" cy="400" r="6" /><circle cx="240" cy="400" r="6" /><circle cx="280" cy="400" r="6" />
-          <circle cx="200" cy="440" r="6" /><circle cx="240" cy="440" r="6" /><circle cx="280" cy="440" r="6" />
-        </g>
-        <rect x="320" y="320" width="160" height="160" fill="#FF6B35" />
-        <circle cx="400" cy="400" r="52" fill="#0E1424" />
-        <circle cx="400" cy="400" r="20" fill="#F5F2EC" />
+      <svg viewBox="0 0 480 480" class="w-full max-w-md mx-auto lg:max-w-none rounded-3xl" role="img" aria-label="Abstract composition of form and interface shapes in navy, teal, mint, and sky blue">
+          <rect width="480" height="480" style="fill:rgb(var(--c-paper-dark))" />
+          <rect x="0" y="0" width="160" height="160" style="fill:rgb(var(--c-civic))" />
+          <rect x="44" y="44" width="72" height="72" rx="10" fill="none" style="stroke:rgb(var(--c-paper))" stroke-width="10" />
+          <path d="M62 82 L76 96 L100 66" fill="none" style="stroke:rgb(var(--c-signal))" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+          <rect x="160" y="0" width="160" height="160" style="fill:rgb(var(--c-sky))" />
+          <rect x="190" y="40" width="100" height="16" rx="8" style="fill:rgb(var(--c-ink))" />
+          <rect x="190" y="72" width="100" height="16" rx="8" style="fill:rgb(var(--c-ink))" opacity="0.25" />
+          <rect x="190" y="104" width="100" height="16" rx="8" style="fill:rgb(var(--c-ink))" opacity="0.25" />
+          <rect x="320" y="0" width="160" height="160" style="fill:rgb(var(--c-ink))" />
+          <rect x="350" y="36" width="100" height="26" rx="6" fill="none" style="stroke:rgb(var(--c-paper))" stroke-width="4" />
+          <rect x="356" y="44" width="46" height="10" rx="5" style="fill:rgb(var(--c-paper))" />
+          <rect x="350" y="76" width="100" height="26" rx="6" fill="none" style="stroke:rgb(var(--c-signal))" stroke-width="4" />
+          <rect x="350" y="116" width="62" height="26" rx="13" style="fill:rgb(var(--c-signal))" />
+          <rect x="0" y="160" width="160" height="160" style="fill:rgb(var(--c-signal))" />
+          <circle cx="80" cy="240" r="46" fill="none" style="stroke:rgb(var(--c-ink))" stroke-width="14" />
+          <circle cx="80" cy="240" r="16" style="fill:rgb(var(--c-ink))" />
+          <rect x="160" y="160" width="160" height="160" style="fill:rgb(var(--c-paper))" />
+          <path d="M192 288 H232 V232 H288 V192" fill="none" style="stroke:rgb(var(--c-ink))" stroke-width="8" stroke-linejoin="round" />
+          <circle cx="192" cy="288" r="14" style="fill:rgb(var(--c-civic))" />
+          <circle cx="232" cy="232" r="14" style="fill:rgb(var(--c-signal))" />
+          <circle cx="288" cy="192" r="14" style="fill:rgb(var(--c-ink))" />
+          <rect x="320" y="160" width="160" height="160" style="fill:rgb(var(--c-civic))" />
+          <path d="M320 320 V160 A160 160 0 0 1 480 320 Z" style="fill:rgb(var(--c-sky))" opacity="0.9" />
+          <rect x="0" y="320" width="160" height="160" style="fill:rgb(var(--c-ink))" />
+          <g style="fill:rgb(var(--c-sky))">
+            <circle cx="40" cy="360" r="7" /><circle cx="80" cy="360" r="7" /><circle cx="120" cy="360" r="7" />
+            <circle cx="40" cy="400" r="7" /><circle cx="80" cy="400" r="7" /><circle cx="120" cy="400" r="7" />
+            <circle cx="40" cy="440" r="7" /><circle cx="80" cy="440" r="7" /><circle cx="120" cy="440" r="7" />
+          </g>
+          <rect x="160" y="320" width="160" height="160" style="fill:rgb(var(--c-sky))" />
+          <rect x="190" y="350" width="100" height="100" rx="12" fill="none" style="stroke:rgb(var(--c-ink))" stroke-width="6" stroke-dasharray="14 10" />
+          <path d="M240 380 L240 428 L252 416 L262 438 L272 433 L262 411 L278 411 Z" style="fill:rgb(var(--c-ink))" />
+          <rect x="320" y="320" width="160" height="160" style="fill:rgb(var(--c-signal))" />
+          <circle cx="400" cy="400" r="52" style="fill:rgb(var(--c-ink))" />
+          <path d="M400 348 A52 52 0 0 1 400 452 Z" style="fill:rgb(var(--c-paper))" />
       </svg>
     </div>
   </div>

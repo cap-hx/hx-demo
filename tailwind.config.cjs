@@ -4,15 +4,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#0E1424',
-        paper: '#F5F2EC',
-        'paper-dark': '#E8E2D6',
-        signal: '#FF6B35',
-        civic: '#2340C8'
+        ink: 'rgb(var(--c-ink) / <alpha-value>)',
+        paper: 'rgb(var(--c-paper) / <alpha-value>)',
+        'paper-dark': 'rgb(var(--c-paper-dark) / <alpha-value>)',
+        signal: 'rgb(var(--c-signal) / <alpha-value>)',
+        civic: 'rgb(var(--c-civic) / <alpha-value>)'
       },
       fontFamily: {
-        display: ['Fraunces', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif']
+        display: ['var(--font-display)'],
+        sans: ['var(--font-sans)']
       }
     }
   },

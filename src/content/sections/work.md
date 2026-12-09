@@ -4,4 +4,4 @@ type: work
 order: 2
 ---
 
-The kinds of problems we take on. These are sample projects, simplified for illustration.
+Real problems from our federal health work. Details are generalized and names removed.
