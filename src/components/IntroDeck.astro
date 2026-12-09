@@ -18,35 +18,19 @@ const loop = [
 const setup = [
   {
     n: '1',
-    title: 'Asked AI to find a free starter site',
-    body: 'It searched GitHub for a public website template, and I made my own copy.'
+    title: 'Asked AI to find a starter site and give it an HX look',
+    body: 'It found a free website template on GitHub. I described the feel I wanted in plain English, and it changed the colors, words, and layout.'
   },
   {
     n: '2',
-    title: 'Asked it to give the site an HX look',
-    body: 'I described the feel I wanted in plain English, and it changed the colors, words, and layout.'
+    title: 'Connected AI to Figma and rebuilt the site there',
+    body: 'A connector lets AI work inside another app for me. I turned it on once. The result is real design I can edit, not a screenshot.'
   },
   {
     n: '3',
-    title: 'Had it rebuild the site in Figma',
-    body: 'Not a screenshot: real design I can edit, matching the live site.'
-  },
-  {
-    n: '4',
-    title: 'Connected AI to Figma',
-    body: 'A connector lets AI work inside another app for me. I turned it on once.'
-  },
-  {
-    n: '5',
     title: 'Put the site online',
     body: 'GitHub Pages hosts it for free. AI wrote the small scripts that publish changes and reset the demo. I just paste one command.'
   }
-]
-
-const prompts = [
-  'Walk me through this step by step. Assume I’m new to this.',
-  'Which terminal should I use, and what commands should I run, in what order?',
-  'I got this error. What does it mean, and what do I do next?'
 ]
 ---
 <div
@@ -76,10 +60,10 @@ const prompts = [
     <section class="flex min-h-screen flex-col justify-center py-24" aria-labelledby="intro-title">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">10 Days of AI &middot; HX Practice</p>
       <h2 id="intro-title" class="reveal mt-6 font-display text-5xl leading-[1.05] tracking-tight sm:text-7xl" style="--d:120ms">
-        Using Claude as a coworker with the tools you already use.
+        Using AI as a coworker with the tools you already use.
       </h2>
       <p class="reveal mt-8 max-w-2xl text-xl leading-relaxed text-paper/80" style="--d:240ms">
-        Claude is my example today, but any AI tool can do this. First, why it matters, and how simple the setup was.
+        Any AI tool can do this. I will use Claude today paired with Figma. This works with any tools you already use (Word, PPT, etc.).
       </p>
       <p id="intro-hint" class="reveal mt-16 text-base text-paper/60" style="--d:360ms">
         Scroll, or press Space, to continue &darr;
@@ -93,12 +77,12 @@ const prompts = [
         Lossless design.
       </h2>
       <p class="reveal mt-6 max-w-2xl text-xl leading-relaxed text-paper/80" style="--d:200ms">
-        An idea starts out clear. By the time it becomes a finished product, some of that original intention has
-        usually slipped away. Lossless design means keeping it intact, all the way to the end.
+        An idea starts out clear, but some of that original intention usually slips away before it becomes a finished
+        product. Lossless design means keeping it intact, all the way to the end.
       </p>
       <p class="reveal mt-4 max-w-2xl text-xl leading-relaxed text-paper/80" style="--d:260ms">
-        AI helps because it runs on context: the information it uses to make decisions. The more it knows about
-        our work, the better its help.
+        Lossless design works because teams build in the delivered medium from day one. AI keeps the context, so the
+        original intent survives each step, and the finished product is easier to use.
       </p>
 
       <div class="reveal mt-12 grid gap-8 md:grid-cols-2" style="--d:300ms">
@@ -131,32 +115,9 @@ const prompts = [
           <p class="mt-3 text-sm text-paper/60">The original intention stays whole from start to finish.</p>
         </figure>
       </div>
-      <p class="mt-3 text-xs text-paper/50">Illustration, not data.</p>
     </section>
 
-    <!-- 3. What it gives us -->
-    <section class="flex min-h-[85vh] flex-col justify-center py-20">
-      <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">What we gain</p>
-      <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-5xl" style="--d:100ms">
-        Everyone gets the full picture.
-      </h2>
-      <ul class="mt-12 grid gap-6 md:grid-cols-3">
-        <li class="reveal rounded-2xl border border-paper/20 p-6" style="--d:150ms">
-          <p class="font-display text-2xl">Better-informed teams</p>
-          <p class="mt-3 text-lg text-paper/75">Designers and product teams see what is really live, plus the reasons behind it.</p>
-        </li>
-        <li class="reveal rounded-2xl border border-paper/20 p-6" style="--d:300ms">
-          <p class="font-display text-2xl">Software that works for people</p>
-          <p class="mt-3 text-lg text-paper/75">When the original intention survives, the finished product is easier to use.</p>
-        </li>
-        <li class="reveal rounded-2xl border border-paper/20 p-6" style="--d:450ms">
-          <p class="font-display text-2xl">Meets client needs</p>
-          <p class="mt-3 text-lg text-paper/75">What the client asked for stays in view, from the first sketch to launch.</p>
-        </li>
-      </ul>
-    </section>
-
-    <!-- 4. How the loop works -->
+    <!-- 3. How the loop works -->
     <section class="flex min-h-[85vh] flex-col justify-center py-20">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">How it works</p>
       <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-5xl" style="--d:100ms">
@@ -176,11 +137,11 @@ const prompts = [
       </p>
     </section>
 
-    <!-- 5. Pre-work -->
+    <!-- 4. Pre-work -->
     <section class="flex min-h-[85vh] flex-col justify-center py-20">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">How I set it up</p>
       <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-5xl" style="--d:100ms">
-        Five steps, mostly just chatting.
+        Three steps, mostly just chatting.
       </h2>
       <ol class="mt-12 space-y-5">
         {setup.map((s, i) => (
@@ -193,31 +154,12 @@ const prompts = [
           </li>
         ))}
       </ol>
-    </section>
-
-    <!-- 6. Basic tech skills -->
-    <section class="flex min-h-[85vh] flex-col justify-center py-20">
-      <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">The important part</p>
-      <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-6xl" style="--d:100ms">
-        None of this takes more than basic tech skills.
-      </h2>
-      <p class="reveal mt-6 max-w-2xl text-xl leading-relaxed text-paper/80" style="--d:200ms">
-        I couldn&rsquo;t have written those scripts myself. I clicked around in Figma, pasted a few commands into
-        Terminal, and told AI what I wanted in plain English. Whenever I got stuck, I asked it to walk me through
-        the next step.
-      </p>
-      <p class="reveal mt-10 text-sm font-semibold uppercase tracking-widest text-paper/60" style="--d:300ms">Things I actually asked</p>
-      <ul class="mt-4 space-y-3">
-        {prompts.map((p, i) => (
-          <li class="reveal rounded-2xl bg-paper/10 px-6 py-4 text-xl" style={`--d:${360 + i * 120}ms`}>&ldquo;{p}&rdquo;</li>
-        ))}
-      </ul>
-      <p class="reveal mt-8 max-w-2xl text-lg text-paper/75" style="--d:800ms">
-        AI isn&rsquo;t always right. It can miss a comment or misread what you meant, so I always check its work.
+      <p class="reveal mt-10 max-w-2xl text-xl leading-relaxed text-paper/80" style="--d:420ms">
+        None of this takes more than basic tech skills. Whenever I got stuck, I asked AI to walk me through the next step.
       </p>
     </section>
 
-    <!-- 7. Human in the loop -->
+    <!-- 5. Human in the loop -->
     <section class="flex min-h-[85vh] flex-col justify-center py-20">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">People stay in charge</p>
       <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-5xl" style="--d:100ms">
@@ -237,10 +179,10 @@ const prompts = [
           <p class="mt-3 text-lg text-paper/75">We can tell AI up front to follow our design system and our team&rsquo;s guidelines.</p>
         </li>
       </ul>
-      <p class="reveal mt-8 text-base text-paper/60" style="--d:600ms">Today&rsquo;s site is a made-up demo, so nothing here touches a real client.</p>
+      <p class="reveal mt-8 text-base text-paper/60" style="--d:600ms">AI isn&rsquo;t always right, so I always check its work. Today&rsquo;s site is a made-up demo, so nothing here touches a real client.</p>
     </section>
 
-    <!-- 8. First steps -->
+    <!-- 6. First steps -->
     <section class="flex min-h-[85vh] flex-col justify-center py-20">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">Your first steps</p>
       <h2 class="reveal mt-5 font-display text-4xl leading-tight tracking-tight sm:text-5xl" style="--d:100ms">
@@ -265,7 +207,7 @@ const prompts = [
       </p>
     </section>
 
-    <!-- 9. Before we start -->
+    <!-- 7. Before we start -->
     <section class="flex min-h-[85vh] flex-col justify-center py-24">
       <p class="reveal text-sm font-semibold uppercase tracking-widest text-signal">Before we start</p>
       <h2 class="reveal mt-5 font-display text-5xl leading-[1.05] tracking-tight sm:text-7xl" style="--d:100ms">Now let&rsquo;s see it happen.</h2>
