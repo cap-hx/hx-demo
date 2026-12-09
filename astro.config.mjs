@@ -11,9 +11,10 @@ const env = process.env.NODE_ENV
 
 switch (env) {
   case 'pages':
-    build.baseURL = '/astro-landing-page/'
+    // GitHub Pages: https://cap-hx.github.io/hx-demo/
+    build.baseURL = '/hx-demo/'
     build.outDir = './docs'
-    build.siteURL = 'https://ttntm.github.io/astro-landing-page/'
+    build.siteURL = 'https://cap-hx.github.io/hx-demo/'
     break
 
   case 'production':

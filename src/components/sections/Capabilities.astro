@@ -1,0 +1,29 @@
+---
+import capabilities from '../../data/capabilities.json'
+
+interface Props {
+  title: string
+}
+
+const { title } = Astro.props
+---
+<section id="capabilities" aria-labelledby="cap-title" class="py-20 lg:py-32">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10">
+    <div class="max-w-2xl">
+      <p class="text-sm font-semibold uppercase tracking-widest text-civic">Capabilities</p>
+      <h2 id="cap-title" class="mt-4 font-display font-medium tracking-tight text-4xl sm:text-5xl leading-tight">{title}</h2>
+      <div class="mt-6 text-lg text-ink/75">
+        <slot />
+      </div>
+    </div>
+    <ol class="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      {capabilities.map((c, i) => (
+        <li class="border-t-2 border-ink pt-6">
+          <span class="font-display text-3xl text-civic" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="mt-3 text-xl font-semibold">{c.title}</h3>
+          <p class="mt-3 text-ink/75 leading-relaxed">{c.content}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

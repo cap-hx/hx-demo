@@ -1,0 +1,26 @@
+[
+  {
+    "title": "User research",
+    "content": "Interviews, usability testing, and field studies that put real users, including people with disabilities, at the center of decisions."
+  },
+  {
+    "title": "Service design",
+    "content": "Journey maps and service blueprints that connect what people see to the policies and systems working behind the scenes."
+  },
+  {
+    "title": "Product & UX design",
+    "content": "Interaction design and prototyping, from first sketch to production-ready interfaces that have been tested with users."
+  },
+  {
+    "title": "Design systems",
+    "content": "Component libraries, tokens, and documentation that help many teams build consistent, accessible services."
+  },
+  {
+    "title": "Accessibility",
+    "content": "Section 508 and WCAG expertise built into every phase of the work, not bolted on at the end."
+  },
+  {
+    "title": "Content & plain language",
+    "content": "Clear, human writing that follows plain language guidance and holds up in review."
+  }
+]

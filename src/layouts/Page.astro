@@ -7,18 +7,19 @@ import Navbar from '../components/Navbar.astro'
 import '../styles/global.css'
 import '../styles/normalize.css'
 
-const {frontmatter} = Astro.props
+const { frontmatter } = Astro.props
 ---
 <html lang={siteData.language}>
-  <Head image={frontmatter.image || undefined} title={`${frontmatter.title} | ${siteData.author}`} />
-  <body>
+  <head>
+    <Head image={frontmatter.image || undefined} title={`${frontmatter.title} | ${siteData.author}`} />
+  </head>
+  <body class="font-sans bg-paper text-ink">
+    <a href="#main" class="skip-link">Skip to main content</a>
     <Navbar />
-    <main id={frontmatter.title} class="w-full flex flex-col justify-center items-center">
-      <div class="self-center w-full sm:w-2/3 xl:w-1/2 px-4 sm:px-0 pt-16">
-        <h1 class="font-bold uppercase tracking-widest text-gray-800 text-2xl mb-4">{frontmatter.title}</h1>
-        <div class="font-light text-black text-lg">
-          <slot />
-        </div>
+    <main id="main" class="mx-auto max-w-3xl px-6 lg:px-10 py-16 lg:py-24">
+      <h1 class="font-display font-medium tracking-tight text-4xl sm:text-5xl leading-tight mb-8">{frontmatter.title}</h1>
+      <div class="prose prose-lg max-w-none prose-p:text-ink/80 prose-a:text-civic prose-headings:font-display">
+        <slot />
       </div>
     </main>
     <Footer />

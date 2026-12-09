@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "Benefits & eligibility",
+    "title": "Making eligibility readable",
+    "content": "Rewrote a dense eligibility screener in plain language, then tested it with applicants, caseworkers, and assistive-technology users.",
+    "big": "14 → 5",
+    "bigLabel": "screener steps",
+    "accent": "bg-signal"
+  },
+  {
+    "tag": "Design systems",
+    "title": "One system, many services",
+    "content": "Built a shared component library and content guide so dozens of product teams could ship consistent, accessible interfaces.",
+    "big": "40+",
+    "bigLabel": "services on one system",
+    "accent": "bg-paper"
+  },
+  {
+    "tag": "Accessibility",
+    "title": "Forms that work for everyone",
+    "content": "Audited and rebuilt high-traffic forms against Section 508 and WCAG, pairing automated checks with real-user testing.",
+    "big": "AA",
+    "bigLabel": "WCAG 2.2 target, tested",
+    "accent": "bg-civic"
+  }
+]

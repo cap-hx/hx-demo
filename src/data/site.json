@@ -1,16 +1,11 @@
 {
-  "author": "AWE.SOME",
-  "description": "AWE.SOME - An Astro Landing Page Template",
-  "title": "🚀 AWE.SOME - An Astro Landing Page Template",
+  "author": "HX Studio",
+  "description": "HX Studio is a design and research practice helping federal and civic teams build accessible, understandable digital services.",
+  "title": "HX Studio | Human experience for public-sector technology",
   "language": "en",
+  "email": "hello@example.com",
   "social": [
-    {
-      "title": "Mastodon",
-      "url": "https://mastodon.social/#"
-    },
-    {
-      "title": "LinkedIn",
-      "url": "https://linkedin.com/company/#"
-    }
+    { "title": "LinkedIn", "url": "https://linkedin.com/" },
+    { "title": "GitHub", "url": "https://github.com/cap-hx" }
   ]
 }

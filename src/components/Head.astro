@@ -14,22 +14,20 @@ const imageURL = image
 ---
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<!-- PRELOAD CDN SCRIPTS -->
-<link rel="preconnect" href="https://unpkg.com/popper.js@1" as="script">
-<link rel="preconnect" href="https://unpkg.com/tippy.js@4" as="script">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="description" content={siteData.description}>
 <meta name="author" content={siteData.author}>
 <meta name="robots" content="index,follow">
 
-<!-- BEGIN SOCIAL META DATA -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
 <meta property="og:site_name" content={siteData.title}>
 <meta property="og:title" content={title ? title : siteData.title}>
 <meta property="og:description" content={siteData.description}>
 <meta property="og:url" content={canonicalURL}>
 {imageURL && <meta property="og:image" content={imageURL}>}
-<!-- ./END SOCIAL META DATA -->
 
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#F5F2EC">
 <title>{title ? title : siteData.title}</title>
